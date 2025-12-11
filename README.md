@@ -1,4 +1,4 @@
-# न्याय मित्र (Nyāy Mitra) - AI Legal Assistant
+# Nyāy Sakhi - AI Legal Assistant
 
 An AI-powered legal document analysis and lawyer matching platform designed to make legal assistance accessible to everyone in India.
 
@@ -115,4 +115,4 @@ nyaymitra/
 - Next.js team for the amazing framework
 - Tailwind CSS for utility-first styling
 
-**न्याय मित्र** - Making legal assistance accessible to everyone! 🇮🇳
+**Nyay Sakhi** - Making legal assistance accessible to everyone! 🇮🇳
